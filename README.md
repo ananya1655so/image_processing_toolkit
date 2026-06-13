@@ -1,7 +1,7 @@
 # image_processing_toolkit
 # Real-Time Image Processing Toolkit
 
-A Python + OpenCV application for real-time image processing with multiple transformation modes — supports both **live webcam feed** and **static images**.
+A Python + OpenCV application for real time image processing with multiple transformation modes that supports both **live webcam feed** and **static images**.
 
 ## Features
 
